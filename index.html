@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Catálogo de joguinhos infantis e conquistas do Mateus Games.">
+  <meta name="theme-color" content="#07060c">
+  <title>Mateus Games</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@400;600;700;800&family=Patrick+Hand&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="topo">
+    <div class="topo-miolo">
+      <a class="marca" href="#inicio">
+        <span class="marca-texto" translate="no">
+          <span class="linha-ciano">M4TEUS</span>
+          <span class="linha-rosa">G4MES</span>
+        </span>
+        <svg class="marca-controle" viewBox="0 0 86 52" aria-hidden="true">
+          <rect x="8" y="12" width="70" height="30" rx="15" fill="#ffb020"></rect>
+          <rect x="2" y="20" width="16" height="14" rx="7" fill="#ffb020"></rect>
+          <rect x="68" y="20" width="16" height="14" rx="7" fill="#ffb020"></rect>
+          <path d="M24 27h12M30 21v12" stroke="#2a1600" stroke-width="3" stroke-linecap="round"></path>
+          <circle cx="56" cy="23" r="3.2" fill="#3ee7ff"></circle>
+          <circle cx="64" cy="31" r="3.2" fill="#ff3ec8"></circle>
+        </svg>
+      </a>
+
+      <nav class="abas" role="tablist" aria-label="Seções do site">
+        <button type="button" class="aba" role="tab" id="aba-inicio" data-ir="inicio" aria-controls="painel-inicio" aria-selected="true" tabindex="0">Início</button>
+        <button type="button" class="aba" role="tab" id="aba-jogos" data-ir="jogos" aria-controls="painel-jogos" aria-selected="false" tabindex="-1">Jogos</button>
+        <button type="button" class="aba" role="tab" id="aba-conquistas" data-ir="conquistas" aria-controls="painel-conquistas" aria-selected="false" tabindex="-1">Conquistas</button>
+        <button type="button" class="aba" role="tab" id="aba-sobre" data-ir="sobre" aria-controls="painel-sobre" aria-selected="false" tabindex="-1">Sobre</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section id="painel-inicio" role="tabpanel" aria-labelledby="aba-inicio">
+      <div class="hero">
+        <div class="hero-texto">
+          <p class="kicker"><span class="led" aria-hidden="true"></span> Catálogo de joguinhos</p>
+          <h1>Os jogos e as conquistas do <span class="nome">Mateus</span></h1>
+          <p class="lead">Joguinhos infantis criados por ele. Cada jogo que ficar pronto ganha um card neste catálogo.</p>
+          <div class="acoes">
+            <button type="button" class="botao" data-ir="jogos">Ver os jogos</button>
+            <button type="button" class="botao botao-fantasma" data-ir="sobre">Sobre o Mateus</button>
+          </div>
+        </div>
+        <figure class="hero-figura">
+          <img src="assets/identidade.jpg" alt="Letreiro neon M4TEUS G4MES na parede de tijolos, ao lado do computador e do controle." fetchpriority="high">
+        </figure>
+      </div>
+      <div class="mesa" aria-hidden="true"></div>
+
+      <div class="secao">
+        <div class="portais">
+          <button type="button" class="portal portal-rosa" data-ir="jogos">
+            <span class="portal-kicker">Catálogo</span>
+            <h2>Jogos</h2>
+            <p>Os joguinhos criados pelo Mateus entram aqui, cada um no seu card.</p>
+            <span class="portal-acao">Abrir catálogo</span>
+          </button>
+          <button type="button" class="portal portal-ciano" data-ir="conquistas">
+            <span class="portal-kicker">Marcos</span>
+            <h2>Conquistas</h2>
+            <p>Medalhas e momentos importantes ficam reunidos numa aba só deles.</p>
+            <span class="portal-acao">Ver conquistas</span>
+          </button>
+        </div>
+
+        <div class="chamada">
+          <img src="assets/mateus.jpg" alt="Ilustração do Mateus no quarto, de camiseta azul, sentado na cadeira em frente ao computador.">
+          <div>
+            <h2>Quem cria os jogos</h2>
+            <p>Um retrato do Mateus e a página com a história dele.</p>
+            <button type="button" class="botao botao-rosa" data-ir="sobre">Ler a aba Sobre</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="painel-jogos" class="painel-escuro" role="tabpanel" aria-labelledby="aba-jogos" hidden>
+      <div class="secao">
+        <header class="cabeca">
+          <p class="kicker"><span class="led" aria-hidden="true"></span> Catálogo</p>
+          <h2 class="titulo-secao">Jogos</h2>
+          <p class="resumo" id="resumo-jogos">Nenhum jogo publicado ainda. Os cards abaixo estão reservados.</p>
+        </header>
+        <div id="grade-jogos" class="grade"></div>
+      </div>
+    </section>
+
+    <section id="painel-conquistas" class="painel-escuro" role="tabpanel" aria-labelledby="aba-conquistas" hidden>
+      <div class="secao">
+        <header class="cabeca">
+          <p class="kicker"><span class="led" aria-hidden="true"></span> Marcos</p>
+          <h2 class="titulo-secao">Conquistas</h2>
+          <p class="resumo" id="resumo-conquistas">Nenhuma conquista publicada ainda. Os cards abaixo estão reservados.</p>
+        </header>
+        <div id="grade-conquistas" class="grade grade-conquistas"></div>
+      </div>
+    </section>
+
+    <section id="painel-sobre" class="painel-claro" role="tabpanel" aria-labelledby="aba-sobre" hidden>
+      <div class="secao sobre-grade">
+        <figure class="moldura">
+          <img src="assets/mateus.jpg" alt="Ilustração do Mateus no quarto, de camiseta azul, sentado na cadeira em frente ao computador.">
+          <span class="nota nota-verde" aria-hidden="true">jogos</span>
+          <span class="nota nota-amarela" aria-hidden="true">ideias</span>
+        </figure>
+        <div class="prosa">
+          <p class="etiqueta">Texto provisório</p>
+          <h2 class="titulo-secao">Sobre o Mateus</h2>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+          <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+          <p>Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, turpis et commodo pharetra, est eros bibendum elit, nec luctus magna felis sollicitudin mauris. Integer in mauris eu nibh euismod gravida.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="secao secao-rodape">
+      <p class="rodape-marca" translate="no"><span>M4TEUS</span> <span>G4MES</span></p>
+      <p>Joguinhos infantis do Mateus. Catálogo em construção.</p>
+    </div>
+    <button type="button" class="botao-secreto" id="abrir-cadastro" aria-haspopup="dialog" aria-controls="cadastro-jogo" aria-label="Adicionar jogo" title="Adicionar jogo">+</button>
+  </footer>
+
+  <dialog class="cadastro" id="cadastro-jogo" aria-labelledby="cadastro-titulo">
+    <form id="form-jogo" autocomplete="off">
+      <div class="cadastro-topo">
+        <div>
+          <p class="kicker"><span class="led" aria-hidden="true"></span> Cadastro</p>
+          <h2 id="cadastro-titulo">Novo jogo</h2>
+        </div>
+        <button type="button" class="fechar-cadastro" id="fechar-cadastro" aria-label="Fechar">×</button>
+      </div>
+      <p class="mudo cadastro-nota">O título vira o botão do card. Os jogos ficam salvos neste navegador.</p>
+
+      <label class="campo" for="campo-titulo">Título
+        <input id="campo-titulo" name="titulo" type="text" required maxlength="80" placeholder="Nome do jogo">
+      </label>
+      <label class="campo" for="campo-link">URL do jogo
+        <input id="campo-link" name="link" type="url" required inputmode="url" spellcheck="false" placeholder="https://">
+      </label>
+      <label class="campo" for="campo-capa">Imagem (URL)
+        <input id="campo-capa" name="capa" type="url" required inputmode="url" spellcheck="false" placeholder="https://">
+      </label>
+
+      <p class="cadastro-erro" id="cadastro-erro" role="alert" hidden></p>
+      <p class="cadastro-ok" id="cadastro-ok" role="status" hidden></p>
+      <figure class="cadastro-preview" id="cadastro-preview" hidden>
+        <img id="cadastro-preview-img" alt="">
+      </figure>
+
+      <button type="submit" class="botao">Adicionar jogo</button>
+
+      <div class="cadastro-lista">
+        <h3>Já cadastrados</h3>
+        <ul id="lista-jogos"></ul>
+      </div>
+    </form>
+  </dialog>
+
+  <script src="js/catalogo.js" defer></script>
+</body>
+</html>
