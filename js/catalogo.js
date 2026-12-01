@@ -48,6 +48,11 @@ const JOGOS_PRONTOS = [
     capa: "assets/super-bool-mateus.jpg",
     link: "https://mateus-ferreira10.itch.io/superbool-mateus"
   },
+  {
+    titulo: "Gugo",
+    capa: "assets/gugo.jpg",
+    link: "https://netfelix140-netizen.github.io/Gugo/"
+  },
 ];
 
 const CHAVE_JOGOS = "mateus-games.jogos";
